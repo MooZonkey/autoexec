@@ -19,6 +19,7 @@ Now, extract the contents of the zip file here.
 
 The final thing to configure before launching the game is to edit the game's launch options. 
 Right click TF2 > Properties > General
+
 Scroll down just a bit until you see 'Launch Options', and then paste the following in:
 
 -vulkan -high -skip -novid -nojoy -nosteamcontroller -noff -softparticlesdefaultoff -particles 512 -reuse -console -nohltv -useforcedmparms -noforcemaccel -noforcemspd -noshaderapi -nominidumps	-dev
