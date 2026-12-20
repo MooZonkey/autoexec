@@ -12,6 +12,7 @@ Go to the Releases section to the right
 Download the most recent release. If you want to optimize everything: download all.zip. If you want to optimize everything but graphics: download allButGraphics.zip. 
 Once the desired content is downloaded: extract the contents of the *.zip to your game's directory.
 The game directory is in different locations depending on your operating system. To determine where your game files are easily, right click TF2 in your Steam Library, click Properties > Installed Files > Browse
+
 Once you're in the base directory for TF2: navigate to the 'tf' folder, then once again into the 'cfg' folder. 
 
 Now, extract the contents of the zip file here. 
