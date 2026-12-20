@@ -1,11 +1,18 @@
 Please download from the releases menu to the right, which can be found here:
 https://github.com/MooZonkey/autoexec/releases 
 
-If you are experiencing network issues, please download and use one of the supplemental networking cfg files here:
+If you are experiencing network issues with my cfg, then you have substandard internet connectivity. I had to create a separate repository for your use case.
+
+If needed, download and use one of the supplemental networking cfg files here:
 https://github.com/MooZonkey/autoexec-supplementary-scripts
 
 Keep in mind that two networking modules cannot be executed at once. Using more than 1 of the networking modules will result in the cvars (settings) being overwritten by whichever script executes last. 
 Retain only the desired networking module. Delete the other one(s). 
+
+
+
+
+
 
 The installation method is the same regardless of if you download all.zip, or allButGraphics.zip.
 Go to the Releases section to the right
@@ -16,6 +23,11 @@ The game directory is in different locations depending on your operating system.
 Once you're in the base directory for TF2: navigate to the 'tf' folder, then once again into the 'cfg' folder. 
 
 Now, extract the contents of the zip file here. 
+
+
+
+
+
 
 
 The final thing to configure before launching the game is to edit the game's launch options. 
